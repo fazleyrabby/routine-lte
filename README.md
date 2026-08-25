@@ -1,3 +1,5 @@
+
+
 # Routine Management System
 
 Class schedule management system built with **Laravel 13** + **Tabler** admin template.
@@ -28,4 +30,4 @@ php artisan serve
 
 ## Deploy
 
-Push to `deploy` branch → auto-deploys via GitHub Actions self-hosted runner → `routine.fazleyrabbi.xyz`
+Push to `deploy` branch → auto-deploys via GitHub Actions self-hosted runner (`self-hosted, linux, laravel`) → `routine.fazleyrabbi.xyz`
